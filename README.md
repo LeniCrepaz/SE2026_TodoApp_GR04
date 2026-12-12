@@ -1,4 +1,3 @@
-# TodoApp Version2
-
+# TodoApp Version1
 Projektbeschreibung fuer die Todo-App.
 
