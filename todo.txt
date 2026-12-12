@@ -3,4 +3,3 @@ Zweite Aufgabe [mittel]
 Dritte Aufgabe [hoch]
 Vierte Aufgabe [hoch]
 Fuenfte Aufgabe [niedrig]
-FEHLER: Kaputter Eintrag 
