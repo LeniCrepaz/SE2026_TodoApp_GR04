@@ -1,5 +1,5 @@
-Erste Aufgabe 
-Zweite Aufgabe 
-Dritte Aufgabe 
-Vierte Aufgabe 
-Fuenfte Aufgabe 
+Erste Aufgabe [hoch]
+Zweite Aufgabe [mittel]
+Dritte Aufgabe [hoch]
+Vierte Aufgabe [mittel]
+Fuenfte Aufgabe [niedrig]
